@@ -1,0 +1,59 @@
+{
+  "info": {
+    "_postman_id": "9c7d7a11-30c3-4f5c-b54b-9a7d61ab8e20",
+    "name": "Backend teszt",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Bolygók lekérdezése",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "{{baseUrl}}/api/bolygok"
+      }
+    },
+    {
+      "name": "Típusok lekérdezése",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "{{baseUrl}}/api/tipusok"
+      }
+    },
+    {
+      "name": "Új bolygó",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"neve\": \"Pelda bolygo\", \"tipus_id\": 4, \"tomeg\": 1.2, \"egyenlitori_sugar\": 1.1, \"holdak_szama\": 0, \"nap_tavolsag\": 2.4, \"fold_tavolsag\": 1.4, \"leiras\": \"Teszt leiras\", \"url\": \"https://example.com/planet.jpg\"}"
+        },
+        "url": "{{baseUrl}}/api/ujbolygo"
+      }
+    },
+    {
+      "name": "Bolygó törlése (id módosítandó)",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"id\": 9}"
+        },
+        "url": "{{baseUrl}}/api/torles"
+      }
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+<!doctype html>
+<html lang="hu"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bolygó törlése | Naprendszer</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css"></head><body><nav class="navbar navbar-expand-lg navbar-dark bg-dark"><div class="container"><a class="navbar-brand" href="index.html">☀ Naprendszer</a><button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav"><span class="navbar-toggler-icon"></span></button><div class="collapse navbar-collapse" id="nav"><ul class="navbar-nav ms-auto"><li class="nav-item"><a class="nav-link " href="index.html">Kezdőlap</a></li><li class="nav-item"><a class="nav-link " href="bolygok.html">Bolygók</a></li><li class="nav-item"><a class="nav-link " href="hozzaadas.html">Új bolygó</a></li><li class="nav-item"><a class="nav-link active" href="bolygotorles.html">Törlés</a></li></ul></div></div></nav>
+
+<main class="container py-5"><p class="eyebrow">Adatbázis kezelése</p><h1>Égitestek törlése</h1><p class="text-secondary">Válaszd ki a törölni kívánt bolygót. A művelet nem vonható vissza.</p>
+<div id="delete-status" aria-live="polite"></div><div class="table-responsive"><table class="table table-dark table-hover align-middle"><thead><tr><th>Azonosító</th><th>Név</th><th>Típus</th><th>Művelet</th></tr></thead><tbody id="delete-list"><tr><td colspan="4">Betöltés…</td></tr></tbody></table></div></main>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script type="module" src="js/torles.js"></script></body></html>
