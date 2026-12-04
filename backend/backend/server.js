@@ -14,9 +14,6 @@ const pool = mysql.createPool({
   password: process.env.PASSWORD || "",
   database: process.env.DATABASE || "naprendszer",
   port: Number(process.env.DBPORT || 3307),
-  waitForConnections: true,
-  connectionLimit: 10,
-  queueLimit: 0
 });
 
 // GET /api/bolygok - minden bolygó minden mezője, a típus nevével kiegészítve
